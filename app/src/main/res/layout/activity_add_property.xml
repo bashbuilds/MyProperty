@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#F8F9FA"
+    tools:context=".AddPropertyActivity">
+
+    <LinearLayout
+        android:id="@+id/add_property"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_property"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#222222"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/enter_the_property_details_below"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Property Image -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="4dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/imgProperty"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/image"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_image_placeholder" />
+
+                <Button
+                    android:id="@+id/btnChooseImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/choose_images"
+                    android:layout_gravity="center"
+                    android:backgroundTint="#FF6B6B"
+                    android:textColor="@android:color/white" />
+
+            </FrameLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Selected Property Images -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSelectedImages"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="12dp"
+            android:visibility="gone"
+            android:clipToPadding="false"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:orientation="horizontal" />
+
+        <LinearLayout
+            android:id="@+id/dotsIndicatorLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal" />
+
+        <!-- Property Title -->
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:autofillHints="name"
+            android:hint="@string/property_title"
+            android:inputType="text"
+            android:padding="15dp"
+            android:background="@drawable/bg_search_bar"/>
+
+        <!-- Description -->
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="15dp"
+            android:autofillHints="name"
+            android:gravity="top"
+            android:hint="@string/description"
+            android:inputType="text"
+            android:padding="15dp"
+            android:background="@drawable/bg_search_bar"/>
+
+        <!-- Price -->
+
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:autofillHints="name"
+            android:hint="@string/price"
+            android:inputType="numberDecimal"
+            android:padding="15dp"
+            android:background="@drawable/bg_search_bar"/>
+
+        <!-- Bedrooms & Bathrooms -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etBedrooms"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:autofillHints="name"
+                android:hint="@string/bedrooms"
+                android:inputType="number"
+                android:padding="15dp"
+                android:background="@drawable/bg_search_bar"/>
+
+            <EditText
+                android:id="@+id/etBathrooms"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:autofillHints="name"
+                android:hint="@string/bathrooms"
+                android:inputType="number"
+                android:padding="15dp"
+                android:background="@drawable/bg_search_bar"/>
+
+        </LinearLayout>
+
+        <!-- Location -->
+
+        <EditText
+            android:id="@+id/etCity"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:autofillHints="name"
+            android:hint="@string/city"
+            android:background="@drawable/bg_search_bar"
+            android:inputType="text"
+            android:padding="15dp"/>
+
+        <EditText
+            android:id="@+id/etState"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="@string/state"
+            android:inputType="text"
+            android:autofillHints="name"
+            android:background="@drawable/bg_search_bar"
+            android:padding="15dp"/>
+        <!-- Property Type -->
+
+        <Spinner
+            android:id="@+id/spPropertyType"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Amenities -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/amenities"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"/>
+
+        <CheckBox
+            android:id="@+id/chkParking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/parking"/>
+
+        <CheckBox
+            android:id="@+id/chkSwimmingPool"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/swimming_pool"/>
+
+        <CheckBox
+            android:id="@+id/chkSecurity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_24_7_security"/>
+
+        <CheckBox
+            android:id="@+id/chkGym"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/gym"/>
+
+        <!-- Save Button -->
+
+        <Button
+            android:id="@+id/btnSaveProperty"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp"
+            android:text="@string/save_property"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF6B6B"/>
+
+    </LinearLayout>
+
+</ScrollView>

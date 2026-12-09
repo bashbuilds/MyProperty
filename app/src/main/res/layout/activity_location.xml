@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <!-- Header -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/search_properties"
+            android:textColor="#222222"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/find_properties_by_location_and_filters"
+            android:textColor="#777777"
+            android:textSize="14sp"/>
+
+        <!-- City -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/city"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etCity"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"
+            android:autofillHints="name"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/enter_city"
+            android:inputType="text"
+            android:padding="15dp"/>
+
+        <!-- State -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/state"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etState"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"
+            android:autofillHints="state"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/enter_state"
+            android:inputType="text"
+            android:padding="15dp"/>
+
+        <!-- Property Type -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/property_type"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/spPropertyType"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Minimum Price -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/minimum_price"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etMinPrice"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"
+            android:autofillHints="number"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/_500000"
+            android:inputType="numberDecimal"
+            android:padding="15dp"/>
+
+        <!-- Maximum Price -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/maximum_price"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etMaxPrice"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"
+            android:autofillHints="number"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/_2000000"
+            android:inputType="numberDecimal"
+            android:padding="15dp"/>
+
+        <!-- Bedrooms -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bedrooms"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etBedrooms"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="15dp"
+            android:autofillHints="number"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/_2"
+            android:inputType="number"
+            android:padding="15dp"/>
+
+        <!-- Bathrooms -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bathrooms"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etBathrooms"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp"
+            android:autofillHints="number"
+            android:background="@drawable/bg_search_bar"
+            android:hint="@string/_3"
+            android:inputType="number"
+            android:padding="15dp"/>
+
+        <!-- Buttons -->
+
+        <LinearLayout
+            style="?android:attr/buttonBarStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSearch"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF6B6B"
+                android:text="@string/search"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnClear"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#222222"
+                android:text="@string/clear"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
